@@ -1,46 +1,64 @@
 {
   "plants": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Aloe",
       "image": "./images/aloe.jpg",
       "price": 15.99
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "ZZ Plant",
       "image": "./images/zz-plant.jpg",
       "price": 25.98
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Pilea peperomioides",
       "image": "./images/pilea.jpg",
       "price": 5.99
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Pothos",
       "image": "./images/pothos.jpg",
       "price": 12.11
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Jade",
       "image": "./images/jade.jpg",
       "price": 10.37
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Monstera Deliciosa",
       "image": "./images/monstera.jpg",
       "price": 25.99
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "Fiddle Leaf Fig",
       "image": "./images/fiddle-leaf-fig.jpg",
       "price": 55
+    },
+    {
+      "id": "dcc3",
+      "name": "Lavender",
+      "image": "https://www.google.com/imgres?q=lavender%20image&imgurl=https%3A%2F%2Fwww.monrovia.com%2Fmedia%2Famasty%2Fblog%2F600x840_7423_Lavandula_intermedia_Riverina_Thomas__2497cropMNC_copy.jpg&imgrefurl=https%3A%2F%2Fwww.monrovia.com%2Fbe-inspired%2Fchoose-the-best-lavender-for-your-garden.html%3Fsrsltid%3DAY6E962z2V0NW9-TAYW6uG7cNumLZWtXJSf88-ANs-CAg9Ix932KkzFU&docid=XfhXe8u7GM3Y9M&tbnid=B3rVjtJAJNclYM&vet=12ahUKEwipv6fwv7eYAxWuTUEAHdrWHCIQnPAOegQIKRAA..i&w=600&h=840&hcb=2&ved=2ahUKEwipv6fwv7eYAxWuTUEAHdrWHCIQnPAOegQIKRAA",
+      "price": "1000"
+    },
+    {
+      "id": "3d26",
+      "name": "lime tree",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4PXMh_vpeUVwx5mnPrIf6f35X8bALaqhvytLK-0OjHqWuxRlry_P8EJg&s",
+      "price": "1000"
+    },
+    {
+      "id": "0852",
+      "name": "Baby Apple Tree",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThz2dXdCYKjeg4M4AMdldBgWZeAPXt9VQEr_ZrLdXwRrEDBgzi2NzwsRY&s",
+      "price": "5000"
     }
   ]
 }
